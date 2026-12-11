@@ -55,12 +55,6 @@ export default function Home() {
                 Home
               </button>
               <button
-                onClick={() => scrollToSection('services')}
-                className="text-[#4a4a5a] hover:text-[#7c3aed] transition-colors"
-              >
-                Clients
-              </button>
-              <button
                 onClick={() => scrollToSection('about')}
                 className="text-[#4a4a5a] hover:text-[#7c3aed] transition-colors"
               >
@@ -108,12 +102,6 @@ export default function Home() {
                   className="text-left text-[#4a4a5a] hover:text-[#7c3aed] transition-colors py-2"
                 >
                   Home
-                </button>
-                <button
-                  onClick={() => scrollToSection('services')}
-                  className="text-left text-[#4a4a5a] hover:text-[#7c3aed] transition-colors py-2"
-                >
-                  Clients
                 </button>
                 <button
                   onClick={() => scrollToSection('about')}
@@ -194,42 +182,6 @@ export default function Home() {
             />
           </div>
         </div>
-      </section>
-
-      {/* Clients */}
-      <section id="services" className="py-24 md:py-32 bg-white">
-        <div className="max-w-6xl mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <p className="text-[#7c3aed] font-medium tracking-wide text-sm md:text-base mb-8">
-            Clients
-          </p>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-[#1a1a2e] mb-6">
-            Are we a good match?
-          </h2>
-          <p className="text-lg md:text-xl text-[#6a6a7a] max-w-3xl leading-relaxed mb-8">
-            We work best with teams who are:
-          </p>
-          <ul className="text-lg md:text-xl text-[#4a4a5a] max-w-3xl leading-relaxed space-y-4">
-            {[
-              "Selling a technical product: infrastructure, databases, streaming, developer tools",
-              "Selling to engineers, or to buyers who bring engineers to the call",
-              "Hiring their first reps, onboarding new hires, or otherwise scaling the sales team",
-              "Trying to show developers what the product can do, and why it matters",
-              "Trying to get the founder, or the few people who can pitch, off every sales call",
-            ].map((item) => (
-              <li key={item} className="flex gap-4">
-                <span className="mt-3 h-px w-8 bg-[#7c3aed] flex-shrink-0" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        </motion.div>
-      </div>
       </section>
 
       {/* About Section */}
