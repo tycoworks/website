@@ -167,9 +167,9 @@ export default function Home() {
               tycoworks helps infrastructure startups communicate their product and why it matters, through:
             </motion.p>
             <motion.ul className="text-lg md:text-xl text-[#4a4a5a] leading-relaxed mb-12 space-y-2 list-disc pl-6" variants={fadeUp}>
-              <li>Demos your sales engineers can run, showing buyers what the product can do</li>
-              <li>Sales training, so the whole team can explain it to buyers and users</li>
-              <li>Technical blog posts that show developers how to build with it</li>
+              <li>Demos for sales conversations</li>
+              <li>Sales training for the whole team</li>
+              <li>Technical blog posts for developers</li>
             </motion.ul>
 
             <motion.div variants={fadeUp}>
