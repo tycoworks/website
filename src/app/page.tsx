@@ -160,16 +160,16 @@ export default function Home() {
               className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-light text-[#1a1a2e] leading-[1.1] tracking-tight mb-8"
               variants={fadeUp}
             >
-              Sales Enablement for <span className="font-medium">Technical Products</span>
+              Technical Marketing for <span className="font-medium">Infrastructure Startups</span>
             </motion.h1>
 
             <motion.p className="text-lg md:text-xl text-[#4a4a5a] leading-relaxed mb-4" variants={fadeUp}>
-              tycoworks helps early-stage tech startups enable their sales teams. We help ramp your reps on your product and market by:
+              tycoworks helps infrastructure startups communicate their product and why it matters, through:
             </motion.p>
             <motion.ul className="text-lg md:text-xl text-[#4a4a5a] leading-relaxed mb-12 space-y-2 list-disc pl-6" variants={fadeUp}>
-              <li>Building a product curriculum</li>
-              <li>Running live training and mock calls</li>
-              <li>Certifying each rep on the pitch</li>
+              <li>Demos your sales engineers can run, showing buyers what the product can do</li>
+              <li>Sales training, so the whole team can explain it to buyers and users</li>
+              <li>Technical blog posts that show developers how to build with it</li>
             </motion.ul>
 
             <motion.div variants={fadeUp}>
@@ -220,6 +220,7 @@ export default function Home() {
               "Selling to engineers, or to buyers who bring engineers to the call",
               "Hiring their first reps, onboarding new hires, or otherwise scaling the sales team",
               "Launching a product the team hasn't sold before",
+              "Trying to show developers what the product can do, and why it matters",
               "Trying to get the founder, or the few people who can pitch, off every sales call",
             ].map((item) => (
               <li key={item} className="flex gap-4">
@@ -260,7 +261,7 @@ export default function Home() {
             </p>
 
             <p className="text-lg md:text-xl text-[#a0a0b0] leading-relaxed">
-              I've spent 18 years building and selling infrastructure software and developer tools at companies like Materialize, Genesis Global and Itiviti. At tycoworks, I help infrastructure and developer tool companies get their sales reps ramped and pitch certified. I also write about real-time infrastructure, AI-native development, and product marketing in my{' '}
+              I've spent 18 years building and selling infrastructure software and developer tools at companies like Materialize, Genesis Global, and Itiviti. I also write about real-time infrastructure and AI on my{' '}
               <a
                 href="https://blog.tycoworks.com"
                 target="_blank"

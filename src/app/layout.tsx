@@ -13,8 +13,8 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "tycoworks - Sales Enablement for Technical Products",
-  description: "tycoworks helps infrastructure and developer tool companies ramp sales reps fast: a product curriculum, live training and pitch certification.",
+  title: "tycoworks - Technical Marketing for Infrastructure Startups",
+  description: "tycoworks helps infrastructure startups communicate their product and why it matters, through demos, sales training, and technical blog posts.",
   icons: {
     icon: "/favicon.png",
   },
