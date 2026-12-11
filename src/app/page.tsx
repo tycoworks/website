@@ -219,7 +219,6 @@ export default function Home() {
               "Selling a technical product: infrastructure, databases, streaming, developer tools",
               "Selling to engineers, or to buyers who bring engineers to the call",
               "Hiring their first reps, onboarding new hires, or otherwise scaling the sales team",
-              "Launching a product the team hasn't sold before",
               "Trying to show developers what the product can do, and why it matters",
               "Trying to get the founder, or the few people who can pitch, off every sales call",
             ].map((item) => (
