@@ -189,7 +189,7 @@ export default function Home() {
           <div className="hidden lg:flex flex-1 justify-center items-center">
             <img
               src="/hero.png"
-              alt="A sales rep explaining a systems diagram at a whiteboard to two engineers"
+              alt="A software product in the centre, with lines leading to a demo on a laptop, a training slide, and a blog post"
               className="w-full max-w-xl h-auto"
             />
           </div>
