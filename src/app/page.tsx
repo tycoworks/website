@@ -58,7 +58,7 @@ export default function Home() {
                 onClick={() => scrollToSection('services')}
                 className="text-[#4a4a5a] hover:text-[#7c3aed] transition-colors"
               >
-                Who it's for
+                Clients
               </button>
               <button
                 onClick={() => scrollToSection('about')}
@@ -113,7 +113,7 @@ export default function Home() {
                   onClick={() => scrollToSection('services')}
                   className="text-left text-[#4a4a5a] hover:text-[#7c3aed] transition-colors py-2"
                 >
-                  Who it's for
+                  Clients
                 </button>
                 <button
                   onClick={() => scrollToSection('about')}
@@ -196,7 +196,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Who it's for */}
+      {/* Clients */}
       <section id="services" className="py-24 md:py-32 bg-white">
         <div className="max-w-6xl mx-auto px-6 md:px-12">
         <motion.div
@@ -206,7 +206,7 @@ export default function Home() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
           <p className="text-[#7c3aed] font-medium tracking-wide text-sm md:text-base mb-8">
-            Who it's for
+            Clients
           </p>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-[#1a1a2e] mb-6">
             Are we a good match?
