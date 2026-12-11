@@ -228,8 +228,8 @@ export default function Home() {
                 asChild
                 className="bg-[#7c3aed] hover:bg-[#6d28d9] text-white !px-8 !py-6 text-base rounded-full group transition-all duration-300"
               >
-                <a href="https://calendar.app.google/CJkcsNjYF7PM6sBS7" target="_blank" rel="noopener noreferrer">
-                  Book a call
+                <a href="https://blog.tycoworks.com" target="_blank" rel="noopener noreferrer">
+                  Read the blog
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>
               </Button>
