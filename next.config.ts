@@ -5,8 +5,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/p/:slug",
-        destination: "https://blog.tycoworks.com/p/:slug",
+        source: "/p/:path*",
+        destination: "https://blog.tycoworks.com/p/:path*",
         permanent: true,
       },
       {
