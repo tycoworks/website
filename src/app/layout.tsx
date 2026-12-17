@@ -14,7 +14,7 @@ const firaCode = Fira_Code({
 
 const title = "tycoworks - Technical Marketing for Infrastructure Startups";
 const description =
-  "tycoworks helps infrastructure startups communicate their product and why it matters, through demos, sales training, and technical blog posts.";
+  "tycoworks helps infrastructure startups explain their product and why it matters, through demos, sales training, and technical blog posts.";
 const previewImage = {
   url: "/og-image.png",
   width: 1200,

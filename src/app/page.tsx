@@ -152,7 +152,7 @@ export default function Home() {
             </motion.h1>
 
             <motion.p className="text-lg md:text-xl text-[#4a4a5a] leading-relaxed mb-4" variants={fadeUp}>
-              tycoworks helps infrastructure startups communicate their product and why it matters, through:
+              tycoworks helps infrastructure startups explain their product and why it matters, through:
             </motion.p>
             <motion.ul className="text-lg md:text-xl text-[#4a4a5a] leading-relaxed mb-12 space-y-2 list-disc pl-6" variants={fadeUp}>
               <li>Demos for sales conversations</li>
