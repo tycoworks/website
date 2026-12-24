@@ -68,6 +68,14 @@ export default function Home() {
               >
                 Blog
               </a>
+              <a
+                href="https://github.com/tycoworks"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#4a4a5a] hover:text-[#7c3aed] transition-colors"
+              >
+                GitHub
+              </a>
               <Button
                 onClick={() => window.open('https://calendar.app.google/CJkcsNjYF7PM6sBS7', '_blank')}
                 className="bg-[#7c3aed] hover:bg-[#6d28d9] text-white px-6 py-2 rounded-full"
@@ -116,6 +124,14 @@ export default function Home() {
                   className="text-left text-[#4a4a5a] hover:text-[#7c3aed] transition-colors py-2"
                 >
                   Blog
+                </a>
+                <a
+                  href="https://github.com/tycoworks"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-left text-[#4a4a5a] hover:text-[#7c3aed] transition-colors py-2"
+                >
+                  GitHub
                 </a>
                 <Button
                   onClick={() => window.open('https://calendar.app.google/CJkcsNjYF7PM6sBS7', '_blank')}
